@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+    <Say voice="Polly.Aditi" language="ml-IN">
+        ഹലോ! ദയവായി ബീപ്പിന് ശേഷം നിങ്ങളുടെ സന്ദേശം ഇടുക.
+    </Say>
+    <Say voice="Polly.Joanna" language="en-US">
+        Hello! Please leave your message after the beep.
+    </Say>
+    <Record 
+        maxLength="120" 
+        recordingStatusCallback="/recording/complete"
+        transcribe="false"
+    />
+</Response>
